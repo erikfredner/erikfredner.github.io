@@ -1,8 +1,10 @@
 ---
 title: "Anthologies at Scale: Reading, Fast and Slow"
+authors:
+  - name: Erik Fredner
+  - name: J. D. Porter
+    url: https://www.english.upenn.edu/people/j-d-porter
 ---
-
-Co-authored with [J. D. Porter](https://www.english.upenn.edu/people/j-d-porter).
 
 Digital systems are associated with the fast and easy transfer of data. However, the creation of that data is often slow and difficult.
 

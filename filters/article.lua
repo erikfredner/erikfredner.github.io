@@ -23,6 +23,11 @@
 --     notice: "..."          # optional: the publisher's required wording, verbatim
 --     full-text: false       # optional: the page holds only an abstract
 --
+--   authors:                 # a page that is not an article (a work in
+--     - name: Erik Fredner   # progress): only the byline, from the same
+--     - name: J. D. Porter   # list as `article.authors`
+--       url: https://...
+--
 -- HTML: sets `description` from the abstract (it outranks a frontmatter
 -- description), and builds the values templates/base.html renders: the byline
 -- (co-authored articles only), the Chicago bibliography citation (the CV's
@@ -146,21 +151,25 @@ local function status_line(a)
   return forthcoming and "Forthcoming as" or "Published as"
 end
 
+-- Co-authored works only: a single author is already the site's name.
+local function set_byline(meta, aus)
+  if #aus < 2 then return end
+  local byline = pandoc.Inlines({})
+  for i, au in ipairs(aus) do
+    if i > 1 then
+      byline:extend(pandoc.Inlines(i == #aus and (#aus > 2 and ", and " or " and ") or ", "))
+    end
+    byline:insert(au.url and pandoc.Link(au.name, au.url) or pandoc.Str(au.name))
+  end
+  meta["article-byline"] = byline
+end
+
 local function html_meta(meta, a, aus)
   local s = stem()
   local site = str(meta["site-url"]) or ""
   local full = a["full-text"] ~= false
 
-  local byline = pandoc.Inlines({})
-  if #aus > 1 then
-    for i, au in ipairs(aus) do
-      if i > 1 then
-        byline:extend(pandoc.Inlines(i == #aus and (#aus > 2 and ", and " or " and ") or ", "))
-      end
-      byline:insert(au.url and pandoc.Link(au.name, au.url) or pandoc.Str(au.name))
-    end
-    meta["article-byline"] = byline
-  end
+  set_byline(meta, aus)
 
   meta["article-status"] = pandoc.Inlines(status_line(a) .. ":")
   meta["article-citation"] = citation(meta, a, aus)
@@ -228,7 +237,10 @@ local function Meta(meta)
     meta.description = (stringify(meta.abstract):gsub("%s+", " "))
   end
   local a = meta.article
-  if not a then return meta end
+  if not a then
+    if meta.authors and FORMAT:match("html") then set_byline(meta, authors(meta)) end
+    return meta
+  end
   local aus = authors(a)
   if FORMAT:match("latex") then
     latex_meta(meta, a, aus)
