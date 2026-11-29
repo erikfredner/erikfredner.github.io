@@ -148,6 +148,10 @@ SLIDES_OUT_DIR := $(OUT_DIR)/slides
 SLIDES_SRC := $(wildcard $(SLIDES_SRC_DIR)/*.html)
 SLIDES_OUT := $(patsubst $(SLIDES_SRC_DIR)/%,$(SLIDES_OUT_DIR)/%,$(SLIDES_SRC))
 
+# Site script (was inline in the template; a file so the CSP needs no hash)
+SCRIPT_SRC := js/site.js
+SCRIPT_OUT := $(OUT_DIR)/site.js
+
 # Stylesheet
 STYLE_SRC := css/style.css
 STYLE_OUT := $(OUT_DIR)/style.css
@@ -231,7 +235,7 @@ ARTICLE_PDF_OPTS  := --variable documentclass=article \
 REDIRECT_SRC := $(wildcard $(SRC_DIR)/redirects/*.html)
 REDIRECT_OUT := $(patsubst $(SRC_DIR)/redirects/%,$(OUT_DIR)/%,$(REDIRECT_SRC))
 
-all: csl-autoupdate $(HTML_OUT) $(REDIRECT_OUT) articles pages-prune $(NOTFOUND_OUT) $(IMAGES_OUT) images-prune $(SLIDES_OUT) $(STYLE_OUT) $(FONT_OUT) fonts-prune $(CNAME_OUT) $(NOJEKYLL_OUT) $(FAVICON_OUT) $(ROBOTS_OUT) cv blog tags sitemap
+all: csl-autoupdate $(HTML_OUT) $(REDIRECT_OUT) articles pages-prune $(NOTFOUND_OUT) $(IMAGES_OUT) images-prune $(SLIDES_OUT) $(STYLE_OUT) $(SCRIPT_OUT) $(FONT_OUT) fonts-prune $(CNAME_OUT) $(NOJEKYLL_OUT) $(FAVICON_OUT) $(ROBOTS_OUT) cv blog tags sitemap
 
 # Refresh the vendored CSL from upstream if it hasn't been pulled in the
 # last 30 days. Runs automatically as part of `make`. Failures (e.g. offline)
@@ -411,6 +415,10 @@ $(CNAME_OUT): $(CNAME_SRC) | $(OUT_DIR)
 # Create .nojekyll to disable Jekyll processing
 $(NOJEKYLL_OUT): | $(OUT_DIR)
 	touch $@
+
+# Copy the site script to the site root
+$(SCRIPT_OUT): $(SCRIPT_SRC) | $(OUT_DIR)
+	cp $< $@
 
 # Copy the favicon to the site root
 $(FAVICON_OUT): $(FAVICON_SRC) | $(OUT_DIR)
@@ -647,5 +655,5 @@ serve: all
 	python3 $(SERVE_SCRIPT) --directory $(OUT_DIR) --port $(SERVE_PORT) --bind localhost & \
 	SERVER_PID=$$!; \
 	trap "kill $$SERVER_PID 2>/dev/null" EXIT INT TERM; \
-	{ find $(SRC_DIR) -name '*.md'; find css -name '*.css'; find templates/ -name '*.html' -o -name '*.latex'; find filters/ -name '*.lua'; } | entr $(MAKE) all; \
+	{ find $(SRC_DIR) -name '*.md'; find css -name '*.css'; find js -name '*.js'; find templates/ -name '*.html' -o -name '*.latex'; find filters/ -name '*.lua'; } | entr $(MAKE) all; \
 	kill $$SERVER_PID 2>/dev/null
