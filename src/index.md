@@ -1,6 +1,5 @@
 ---
 title: "About"
-subtitle: "[Email](mailto:erik.fredner@oregonstate.edu){.chip}"
 description: "Erik Fredner is Assistant Professor of Digital Humanities and Literature at Oregon State University, studying US literature and culture using computational methods."
 ---
 

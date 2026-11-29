@@ -754,7 +754,7 @@ article > header .tag-list {
   font-size: 0.85em;
 }
 
-/* Link chips: the home page's email link and the CV's two PDF links
+/* Link chips: the CV's two PDF links
    (`{.chip}` on a markdown link), drawn like the tags above but a little
    larger, since each is a call to action. The border is
    --border-strong because it is what delimits the control (WCAG 1.4.11, as
@@ -791,7 +791,7 @@ a.chip:focus-visible {
   border-color: var(--link);
 }
 
-/* In a subtitle (the home page's and the CV's), which is italic, muted, and 1.25em: set the chips at
+/* In a subtitle (the CV's), which is italic, muted, and 1.25em: set the chips at
    the size they have in body text (0.9em of the body), and leave room for
    a pair to wrap onto two lines on a narrow phone. */
 .subtitle a.chip {
