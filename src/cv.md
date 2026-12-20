@@ -16,7 +16,7 @@ hanging-lists: true
 - []{.short} PhD, English; Graduate Certificate in Digital Humanities, Stanford University, 2021
 - []{.short} AB, English, magna cum laude, Harvard University, 2012
 - []{.short} Undergraduate Teacher Education Program, Harvard Graduate School of Education, 2012
-- []{.short} Visiting Student of English, St Peter's College, University of Oxford, 2011
+- []{.short} Visiting Student of English, University of Oxford, 2011
 
 ## Publications {.pdf-urls pdf-short="Selected Publications"}
 
@@ -212,6 +212,7 @@ hanging-lists: true
 
 ## Service
 
+- Reviewer, *American Literary History*, 2026--
 - Reviewer, *PLOS One*, 2026--
 - Reviewer, *The Journal of Cultural Analytics*, 2026--
 - Reviewer, *Humanities*, 2025--
