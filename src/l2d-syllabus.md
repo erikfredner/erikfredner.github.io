@@ -81,7 +81,7 @@ available on our course site.
 |        |        | data?              | Zuboff[^2]          |               |
 |        |        |                    |                     |               |
 |        |        |                    | Haugen              |               |
-|        |        |                    | (22:00-33:50)[^3]   |               |
+|        |        |                    | (22:00–33:50)[^3]   |               |
 +--------+--------+--------------------+---------------------+---------------+
 | Mar 22 | 3      | What is (big)      | Drucker[^4]         | \-            |
 |        |        | data?              |                     |               |
@@ -201,7 +201,7 @@ currently taking.
 The EE must be satisfactorily completed for *every* contract. There are
 three components this spring:
 
-1) Attend the Spring \'23 Engagements Experience Lecture
+1) Attend the Spring ’23 Engagements Experience Lecture
 
 2) Complete an Academic Advising Activity
 
@@ -211,7 +211,7 @@ three components this spring:
 
 Attend---either virtually, or in person---ONE Engagements lecture each
 quarter. This spring, the second event is Eze Amos' talk about the
-series of photographs he took on August 11-12, 2017 of the Unite the
+series of photographs he took on August 11–12, 2017 of the Unite the
 Right and counter-protests. **The talk will be held on April 11^th^ at 7
 pm in the Paramount Theater in downtown Charlottesville.** For those of
 you who are unable to attend in person, the talk will be recorded and
@@ -250,7 +250,7 @@ or presentations) have a set date and time. See the
 Engagements Experience website for Scholar Speak Opportunities.
 
 The list will be updated regularly throughout the semester. While you
-have many options for completing this requirement, don\'t wait until the
+have many options for completing this requirement, don't wait until the
 last second as these opportunities are finite.
 
 Engaging Grounds
@@ -261,7 +261,7 @@ opportunities you have as students at UVA. While we hope that you will
 participate in each before graduation, you should select and complete
 one for each Engagements quarter.
 
-- Scholar Speak -- At UVA, faculty (both at UVA and invited from other
+- Scholar Speak---At UVA, faculty (both at UVA and invited from other
   universities) offer seminars, colloquia, and other forms of
   disseminating their original research on a regular basis. Select and
   attend a lecture or presentation from the calendar of events on the
@@ -270,7 +270,7 @@ one for each Engagements quarter.
 
 - [Enslaved African Americans at UVA Self-Guided
   Tour](https://vpdiversity.virginia.edu/sites/vpdiversity.virginia.edu/files/42425%20uva%20slavery%20walking%20tour%20map_revised%20July%202018.pdf) -
-  After downloading the [\"Walking Tours of Grounds\"
+  After downloading the ["Walking Tours of Grounds"
   app](https://www.library.virginia.edu/map/walking-tours), complete
   this tour.
 

@@ -37,7 +37,7 @@ While the main purpose of CPS is to gather data about the labor force, it also f
 
 **SLIDE**
 
-The research division of the National Endowment for the Arts (NEA) fields and analyzes the SPPA.[@marquisNationalEndowmentsArts2013; @iyengarAligningArtsResearch2022] Its work has been used as ammunition in both the reading wars and canon wars.^[For a compelling review of the reading wars, see @johnsScienceReadingInformation2023, 323-375. On the NEA, the National Endowment for the Humanities, and the canon wars, see @gatesLooseCanonsNotes1992, 87-105.]
+The research division of the National Endowment for the Arts (NEA) fields and analyzes the SPPA.[@marquisNationalEndowmentsArts2013; @iyengarAligningArtsResearch2022] Its work has been used as ammunition in both the reading wars and canon wars.^[For a compelling review of the reading wars, see @johnsScienceReadingInformation2023, 323–375. On the NEA, the National Endowment for the Humanities, and the canon wars, see @gatesLooseCanonsNotes1992, 87–105.]
 
 To the extent that scholars know about the SPPA, it is almost certainly by way of the NEA's reports. The best known of these is the 2004 *Reading at Risk*, which showed broad declines in reading.[@ReadingRiskSurvey2004a] More recent reports on the SPPA have drawn less controversy. Unfortunately, less controversy has also meant less attention. That has been a mistake.
 
@@ -81,7 +81,7 @@ While these graphs give us a sense of directionality, it is hard to reason about
 
 **SLIDE**
 
-Odds ratios can help us reason about how big these changes are by comparing them to a *reference year*.^[Previous studies have used odds ratios to evaluate changing participation rates in the SPPA, and I have adapted their methods to the questions about reading. I use the same method as in the following paper, but applied to a different set of questions: @dimaggioArtsParticipationCultural2004, 176-177]
+Odds ratios can help us reason about how big these changes are by comparing them to a *reference year*.^[Previous studies have used odds ratios to evaluate changing participation rates in the SPPA, and I have adapted their methods to the questions about reading. I use the same method as in the following paper, but applied to a different set of questions: @dimaggioArtsParticipationCultural2004, 176–177]
 
 **SLIDE**
 

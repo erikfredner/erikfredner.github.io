@@ -142,6 +142,10 @@
 
 html {
   font-size: 100%; /* respect the user's browser default */
+  /* Without this, iOS Safari enlarges body text on its own when a phone is
+     turned sideways, unevenly from block to block. Zoom still works. */
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
   scroll-behavior: smooth;
 }
 
@@ -160,6 +164,12 @@ body {
      ~0.48em for a typical text serif, so at 1.125rem it read a size small. */
   font-size: 1.25rem;
   line-height: 1.55;
+  /* Old-style figures, whose heights vary like lowercase letters, so years and
+     percentages sit in a line of prose instead of standing up like capitals.
+     Set back to `normal` (the font's default lining, tabular figures) where
+     digits line up in columns, are raised, or are code: see table, sup, and
+     code. Headings take lining figures too. Needs `onum` and `pnum` in the subset (scripts/build_fonts.py). */
+  font-variant-numeric: oldstyle-nums proportional-nums;
 }
 
 :target {
@@ -197,6 +207,8 @@ h4,
 h5,
 h6 {
   font-weight: 600;
+  /* Lining figures again: headings here set digits beside capitals (ENG 104Z). */
+  font-variant-numeric: proportional-nums;
   line-height: 1.2;
   margin-block: 1.75em 0.5em;
 }
@@ -282,6 +294,12 @@ p {
    the whole document sideways on a phone — #footnotes already guarded against
    this for citations; body copy needs it too. `break-word` rather than
    `anywhere` so only genuinely over-wide words break. */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
 p,
 li,
 dd,
@@ -1033,6 +1051,7 @@ html:has(.figure-lightbox[open]) {
 table {
   border-collapse: collapse;
   font-size: 0.95em;
+  font-variant-numeric: normal; /* lining, equal widths, so columns align */
   caption-side: bottom;
 }
 
@@ -1091,6 +1110,7 @@ dd {
    0.8em brings Menlo / SF Mono / Consolas within a few percent. */
 code {
   font-family: var(--font-mono);
+  font-variant-numeric: normal;
   font-size: 0.8em;
   background: var(--code-bg);
   padding: 0.1em 0.3em;
@@ -1110,8 +1130,12 @@ pre code {
   padding: 0;
 }
 
+/* The UA's `smaller` (0.83em) is nearly body size, so note numbers competed
+   with the words they follow. */
 sup,
 sub {
+  font-size: 0.75em;
+  font-variant-numeric: normal; /* even heights; old-style 3 and 4 would dip */
   line-height: 0;
 }
 
@@ -1267,7 +1291,9 @@ h1.title:has(+ .article-byline) {
 a.footnote-ref {
   text-decoration: none;
   font-weight: 600;
-  padding: 0 0.15em;
+  /* Only enough to clear the punctuation before it: at 0.15em the marker
+     looked as if a space had been typed ahead of it. */
+  padding: 0 0.05em;
 }
 
 #footnotes {
@@ -1361,6 +1387,13 @@ a.footnote-ref {
     margin: 2cm;
   }
 
+  /* The screen's 20px body is 15pt on paper; this makes it 12pt. Every size
+     here is in rem or em, so the column narrows with the type and a printed
+     line holds the same number of characters as one on screen. */
+  html {
+    font-size: 80%;
+  }
+
   /* Paper is white whatever the screen's scheme. Without this a reader in
      dark mode prints the dark tokens onto it: captions, bylines, and the
      notes' muted text in #a3a3a3, rules in near-black-on-white #3a3f45. */
@@ -1394,7 +1427,11 @@ a.footnote-ref {
     color: #000;
   }
 
-  a {
+  /* `a:visited` is named because its screen rule outranks a bare `a`, which
+     left followed links printing in purple. */
+  a,
+  a:visited,
+  a.chip:visited {
     color: inherit;
   }
 

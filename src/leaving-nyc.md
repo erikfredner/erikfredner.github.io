@@ -104,7 +104,7 @@ The growth in offset throughout the 1960s prompted a sharp decline in letterpres
 
 While the manufacturing of new letterpresses may have outright ceased by the mid 1970s, the letterpresses that already existed in the United States did not simply disappear. For example, The Chilton Company, a Philadelphia-based magazine and book publisher primarily known for their car repair manuals (and for publishing Frank Herbert’s *Dune* in 1965 after twenty other presses rejected the book), sold off forty flatbed letterpresses toward the end of the 1960s when they transitioned their book manufacturing technologies to offset printing (*PW*, June 1968, 82). Whether Chilton’s offloading of their letterpresses led to the creation of forty small presses is impossible to know; nevertheless, as industry printers continued to swap their letterpresses for offset presses, letterpresses became substantially cheaper through the mid-late twentieth century, opening up trade-quality bookmaking for smaller presses with lower budgets. Bernstein affirms that “as offset began to dominate the printing industry in the early 1970s, letterpresses became very cheap to acquire and innovative letterpress printers [...] could produce books with little other cash expense than paper costs and mailing” (Bernstein 38). Indeed, woven into the origin story of many of today’s most significant non-NYC presses such as Copper Canyon and countless other smaller printing initiatives like Lyn Hejinian’s Tuumba Press, is the purchase of a cheap letterpress, whose widespread availability and affordability was made possible by the transformation of industry printing around offset lithography.
 
-Just as letterpress became affordable throughout the second half of the twentieth century, so too did offset. As newer offset presses and phototypesetters poured into the market on a yearly basis, older offset printers and typesetting equipment were made available at a discount. For instance, the leftist Detroit Printing Co-Op, co-founded in part by Fredy and Lorraine Perlman in late 1969, purchased an old Harris offset press to kickstart the co-op—as well as typesetting equipment from a local defunct print shop—out of which an entire decade of radical publishing emerged from Detroit (Aubert).[^14] The co-op had opted for the rather large and unwieldy offset press so that they could print books in addition to the political flyers that characterized the Detroit publishing scene. That foresight led to the publication and proliferation of the first “unauthorized” English translation of Guy Debord’s *The Society of the Spectacle* in 1970, which saw around 7,000 copies printed at the co-op (and another 23,000 with commercial printers once the co-op shut down in 1979) (Aubert 134-5). Offset facilitated the edition’s characteristic inclusion of images—as offset both allows sharper image reproduction and the seamless printing of images and text at the same time—a distinction which the 1967 French edition lacks.
+Just as letterpress became affordable throughout the second half of the twentieth century, so too did offset. As newer offset presses and phototypesetters poured into the market on a yearly basis, older offset printers and typesetting equipment were made available at a discount. For instance, the leftist Detroit Printing Co-Op, co-founded in part by Fredy and Lorraine Perlman in late 1969, purchased an old Harris offset press to kickstart the co-op—as well as typesetting equipment from a local defunct print shop—out of which an entire decade of radical publishing emerged from Detroit (Aubert).[^14] The co-op had opted for the rather large and unwieldy offset press so that they could print books in addition to the political flyers that characterized the Detroit publishing scene. That foresight led to the publication and proliferation of the first “unauthorized” English translation of Guy Debord’s *The Society of the Spectacle* in 1970, which saw around 7,000 copies printed at the co-op (and another 23,000 with commercial printers once the co-op shut down in 1979) (Aubert 134–5). Offset facilitated the edition’s characteristic inclusion of images—as offset both allows sharper image reproduction and the seamless printing of images and text at the same time—a distinction which the 1967 French edition lacks.
 
 As the co-op’s decision to purchase a larger press suggests, and as the Library of Congress’ acknowledged “weakness” in small press holdings proves, at stake in the adoption of letterpress and offset by a press is the legibility of their publications as “real” books (i.e., clear, uniform printing, quality binding), and subsequently, as objects that could be acquired as American literature by institutions such as the Library of Congress, and thereafter read as literary by historians. Scholars of the small press are familiar with the phrase “the mimeo revolution” as a buzzword to characterize the proliferation of small press activity that emerged in the post-war period following the advent of tabletop duplicators such as the mimeograph and ditto (and later, the risograph and xerox machines).[^15] Yet on practical, archival and ideological grounds, these publications have historically been illegible as literary objects, facilitating their exclusion from archives, canons, and literary histories. Practically, Michael Davidson describes “poetry produced on ditto or mimeo machines” as “not made to last but to circulate quickly, the fragility of its paper and the unevenness of its inking limiting both shelflife and aesthetic appeal. Staples rust, card stock fades, paper yellows and begins to flake” (*Ghostlier Demarcations* 28). Ideologically, rationalized book design (typeset quality print in trade paperbacks and hardcover books) retained and shaped the public image of the literary object, evidenced by Myles’ devaluation of mimeo publications. As letterpress and offset became more available throughout the second half of the twentieth-century, the aesthetic afforded by these methods of production would have been instrumental for ensuring an author’s and work’s legibility (and archivability) as American literature to the Library of Congress, to distributors and booksellers, and to a broader American readership.
 
@@ -114,7 +114,7 @@ The physical manufacturing of books is just one step in the production of Americ
 
 The increase in the productive abilities of printing technologies, and subsequently the number of books in circulation, prompted the development of robust book distribution networks, which publishers both in and outside of NYC used to have their books sold across the nation. Serendipity Books Distribution, later renamed to the better-known (and now defunct) Small Press Distribution, alongside today’s industry giant Ingram, both began distributing books in 1969. University Press of America and Publishers Group West, the two largest distributors in the 1980s, began distributing in 1975 and 1976 respectively (McDowell). These distributors alongside many more played a pivotal role in deregionalizing presses, exposing little known literary geographies to a national market. Even more important for the economics of publishing was the fact that distributors relieved presses from worrying about inventorying and shipping, allowing individuals with little business experience and capital to enter the publishing world.
 
-As running a distribution business requires clear and consistent cataloging, it is no surprise that major distributors cropped up in the United States alongside the introduction of pivotal stockkeeping and cataloging methods, which helped streamline bookselling. Prior to the 1970s there existed no near-universally accepted cataloging standard for books. Standard Book Numbering (SBN) was developed and implemented in Britain in 1967, and emerged as the international standard that we now know as ISBN in 1970. The Library of Congress’s MARC standards and Cataloging in Publication Program came out in 1968 and 1971 respectively. In 1972, Ingram began selling its weekly microfiche catalog: a meticulously standardized list of books for sale that allowed bookstores and libraries anywhere in the nation to reliably purchase the latest publications (Hunt 39-49). These standardizations—by no means uniformly accepted—enabled niche works published outside of NYC to better circulate in a national literary marketplace by making them easy to find and order.[^16] They also produce their own unique “semantic charge,” as Craig Dworkin demonstrates in his compelling reading of the ISSN printed in Hejinian’s *Gesualdo* (“Hypermnesia” 85-6).
+As running a distribution business requires clear and consistent cataloging, it is no surprise that major distributors cropped up in the United States alongside the introduction of pivotal stockkeeping and cataloging methods, which helped streamline bookselling. Prior to the 1970s there existed no near-universally accepted cataloging standard for books. Standard Book Numbering (SBN) was developed and implemented in Britain in 1967, and emerged as the international standard that we now know as ISBN in 1970. The Library of Congress’s MARC standards and Cataloging in Publication Program came out in 1968 and 1971 respectively. In 1972, Ingram began selling its weekly microfiche catalog: a meticulously standardized list of books for sale that allowed bookstores and libraries anywhere in the nation to reliably purchase the latest publications (Hunt 39–49). These standardizations—by no means uniformly accepted—enabled niche works published outside of NYC to better circulate in a national literary marketplace by making them easy to find and order.[^16] They also produce their own unique “semantic charge,” as Craig Dworkin demonstrates in his compelling reading of the ISSN printed in Hejinian’s *Gesualdo* (“Hypermnesia” 85–6).
 
 Bookselling requires advertisement, be it through word of mouth or through traditional advertising. Throughout the 1960s, periodicals and organizations emerged which documented the burgeoning small press movement across the nation, helping smaller publishers acquire readers and authors. In 1965, Len Fulton began publishing his annual *Directory of Little Magazines and Small Presses*, one of the most important records of the small press movement. Beginning as a humble staple-bound chapbook published out of his garage in El Cerrito, California, the publication transformed ten years later into a thick perfect-bound book so as to better accommodate its hundreds of pages filled with small press documentation. As a sign of institutional interest in the small press, in 1983 the industry giant Bowker launched *Small Press: The Magazine of Independent Book Publishing*, a periodical dedicated to highlighting small press ‘success’ stories, bringing the gaze of big publishing to bear on the small press.
 
@@ -126,7 +126,7 @@ These grants and organizations made possible books and presses that otherwise wo
 
 ### Conglomeration, Stagflation, Desktop Publishing
 
-Beyond NYC’s decline in publishing dominance from 1956-77, figure 2 presents an intriguing phenomenon where the number of unique publishers stagnated in the late seventies before skyrocketing in the nineties. Simultaneously, figure 1 shows that the share of archived publishing done in NYC rises from 1978-89 before drastically falling again in the nineties. To account for the stifled growth of the late seventies and early eighties, we suggest conglomeration and stagflation. Dan Sinykin has detailed in *Big Fiction* and various venues how conglomeration consumed smaller publishers in the 1960s, particularly ramping up in the late seventies, so much so that in 1977 the Author’s Guild requested that the Department of Justice “break up the conglomerates,” with the Senate holding a hearing on the subject in 1980 (Childress). Sinykin further emphasizes 1977—the nadir of NYC publications of American literature in the twentieth century—as a particularly terrible year to be in the book business due to poor economic conditions across the nation (*Big Fiction* 5-6). As reading American literature is a (mild) luxury—and its production often unprofitable—it would make sense that non-corporate publishers would slow down in bad economies while bigger publishers begrudgingly carry on through the downturns.
+Beyond NYC’s decline in publishing dominance from 1956–77, figure 2 presents an intriguing phenomenon where the number of unique publishers stagnated in the late seventies before skyrocketing in the nineties. Simultaneously, figure 1 shows that the share of archived publishing done in NYC rises from 1978–89 before drastically falling again in the nineties. To account for the stifled growth of the late seventies and early eighties, we suggest conglomeration and stagflation. Dan Sinykin has detailed in *Big Fiction* and various venues how conglomeration consumed smaller publishers in the 1960s, particularly ramping up in the late seventies, so much so that in 1977 the Author’s Guild requested that the Department of Justice “break up the conglomerates,” with the Senate holding a hearing on the subject in 1980 (Childress). Sinykin further emphasizes 1977—the nadir of NYC publications of American literature in the twentieth century—as a particularly terrible year to be in the book business due to poor economic conditions across the nation (*Big Fiction* 5–6). As reading American literature is a (mild) luxury—and its production often unprofitable—it would make sense that non-corporate publishers would slow down in bad economies while bigger publishers begrudgingly carry on through the downturns.
 
 The data shows that, come the nineties, other cities and unique publishers are back on the rise. In line with our interest in emergent technologies of book production influencing both output and geographic dispersal, we suggest that this return to dominance by other cities in the nineties and onward is associated with the introduction of desktop publishing and POD to the publishing world.
 
@@ -146,7 +146,7 @@ That Pynchon would mock the publishing industry in his second book is perhaps un
 
 Having lived on and off in New York City and written about it extensively in *V.*, Pynchon was familiar with the state of publishing by the time he was writing *Lot 49*, which he penned at a cozy distance from the East coast publishing world in sunny California. The novel follows Oedipa Maas, driven by paranoia and a lust for connection, as she tries to make sense of diffuse clues left by a centuries-old secret postal society. Midway through the story, Oedipa attempts to learn more about the word “Trystero,” uttered in a live performance of *The Courier’s Tragedy*, written by the fictitious Jacobean playwright Richard Wharfinger. Oedipa visits the director backstage and inquires about the script, only to discover that “they were all purple, Dittoed—worn, torn, stained with coffee,” (*Lot 49* 60) a nod to the distinct aesthetic and the fragility of works reproduced using a spirit duplicator—which countless individuals and presses used to cheaply print short runs of texts (including the first twenty-five copies of Allen Ginsberg’s *Howl*, printed six months before the infamous City Lights edition) throughout the twentieth century (Morgan 1). Oedipa then inquires about “the original” and is told to consult a paperback anthology titled *Jacobean Revenge Plays* (*Lot 49* 61). She acquires the paperback and tracks down its source text, a hardcover textbook titled *Plays of Ford, Webster, Tourneur and Wharfinger*. Much to her frustration, she discovers that “the original” paperback’s line about Trystero is missing from the hardcover, despite the fact that “the paperback was supposed to be a straight reprint of the book” (*Lot 49* 81). This discrepancy prompts her to consult the hardcover’s editor, Professor Emory Bortz, a former UC Berkeley English professor:
 
-> Oedipa showed him the paperback with the line in it. Bortz, squinting at the page, groped for another beer. ‘My God,’ he announced, ‘I've been pirated, me and Wharfinger, we've been Bowdlerized in reverse or something.’ He flipped to the front, to see who'd re-edited his edition of Wharfinger. ‘Ashamed to sign it. Damn. I'll have to write the publishers. K. da Chingado and Company? You ever heard of them? New York.’ He looked at the sun through a page or two. ‘Offset.’ Brought his nose close to the text. ‘Misprints. Gah. Corrupt.’ He dropped the book on the grass and looked at it with loathing. (*Lot 49* 124-5)
+> Oedipa showed him the paperback with the line in it. Bortz, squinting at the page, groped for another beer. ‘My God,’ he announced, ‘I've been pirated, me and Wharfinger, we've been Bowdlerized in reverse or something.’ He flipped to the front, to see who'd re-edited his edition of Wharfinger. ‘Ashamed to sign it. Damn. I'll have to write the publishers. K. da Chingado and Company? You ever heard of them? New York.’ He looked at the sun through a page or two. ‘Offset.’ Brought his nose close to the text. ‘Misprints. Gah. Corrupt.’ He dropped the book on the grass and looked at it with loathing. (*Lot 49* 124–5)
 
 Here, New York alongside offset lithography comes to be associated with illicit, inaccurate, and little known publications.[^25] “You ever heard of them?” suggests a surge in New York publishers in the 1960s, who had become relatively obscure even amongst Berkeley academics like Bortz. Meanwhile the Spanish homophonic pun “K. da Chingado” (roughly equivalent to “what the fuck”) operates as an insult flung at The Big Apple from Los Angeles.
 
@@ -171,17 +171,17 @@ Asheim, Lester. “Not Censorship But Selection.” *Wilson Library Bulletin*, n
 
 Aubert, Danielle. *The Detroit Printing Co-Op: The Politics of the Joy of Printing*. Inventory Press, 2019.
 
-Battershill, Claire. *Women and Letterpress Printing 1920-2020: Gendered Impressions*. Cambridge University Press, 2022.
+Battershill, Claire. *Women and Letterpress Printing 1920–2020: Gendered Impressions*. Cambridge University Press, 2022.
 
-Bernstein, Charles. “The Economics of the Small Press: Poetry Publishing” *Talking the Boundless Book: Art, Language, & the Book Arts* edited by Charles Alexander, Minnesota Center for Book Arts, 1995, pp. 33-44.
+Bernstein, Charles. “The Economics of the Small Press: Poetry Publishing” *Talking the Boundless Book: Art, Language, & the Book Arts* edited by Charles Alexander, Minnesota Center for Book Arts, 1995, pp. 33–44.
 
 Black, Joel E. “Ferlinghetti on Trial: The Howl Court Case and Juvenile Delinquency.” *Boom*, vol. 2, no. 4, Dec. 2012, pp. 27–43, <https://doi.org/10.1525/boom.2012.2.4.27>.
 
 “Books All (Database).” *The Library of Congress Cataloging Distribution Service*, 26 June 2024, <https://www.loc.gov/cds/products/product.php?productID=5>.
 
-Casper, Scott E., editor. *The Industrial Book, 1840-1880*. Published in association with the American Antiquarian Society by the University of North Carolina Press, 2007. A History of the Book in America.
+Casper, Scott E., editor. *The Industrial Book, 1840–1880*. Published in association with the American Antiquarian Society by the University of North Carolina Press, 2007. A History of the Book in America.
 
-Charvat, William. *Literary Publishing in America, 1790-1850*. University of Massachusetts Press, 1993.
+Charvat, William. *Literary Publishing in America, 1790–1850*. University of Massachusetts Press, 1993.
 
 Childress, Clayton. “Life inside the Fiction Factory: Dan Sinykin on Conglomerate Publishing,” *Public Books*, 24 Jan. 2024, <https://www.publicbooks.org/life-inside-the-fiction-factory-dan-sinykin-on-conglomerate-publishing/>.
 
@@ -197,9 +197,9 @@ Davidson, Michael. *Ghostlier Demarcations: Modern Poetry and the Material Word*
 
 Drucker, Johanna. *Figuring the Word: Essays on Books, Writing, and Visual Poetics*. Granary Books, 1998.
 
-Dworkin, Craig. “Hypermnesia,” *Boundary 2* vol. 36, no. 3, Aug. 2009, pp. 77-95.
+Dworkin, Craig. “Hypermnesia,” *Boundary 2* vol. 36, no. 3, Aug. 2009, pp. 77–95.
 
-Erickson, Lee. *The Economy of Literary Form: English Literature and the Industrialization of Publishing, 1800-1850*. Johns Hopkins University Press, 1995.
+Erickson, Lee. *The Economy of Literary Form: English Literature and the Industrialization of Publishing, 1800–1850*. Johns Hopkins University Press, 1995.
 
 Fredner, Erik. Erikfredner/Imprints. Version v0.1.0, Zenodo, 7 July 2026. DOI.org (Datacite), <https://doi.org/10.5281/ZENODO.21245096>.
 
@@ -221,7 +221,7 @@ Griswold, Wendy. *American Guides: The Federal Writers' Project and the Casting 
 
 Griswold, Wendy. *Regionalism and the Reading Class*. University of Chicago Press, 2007.
 
-Gross, Robert A., and Mary Kelley, editors. *An Extensive Republic: Print, Culture, and Society in the New Nation, 1790-1840*. Published in Association with the American Antiquarian Society by The University of North Carolina Press, 2010. A History of the Book in America.
+Gross, Robert A., and Mary Kelley, editors. *An Extensive Republic: Print, Culture, and Society in the New Nation, 1790–1840*. Published in Association with the American Antiquarian Society by The University of North Carolina Press, 2010. A History of the Book in America.
 
 Grossman, Claire, et al. “Literature’s Vexed Democratization.” *American Literary History*, vol. 33, no. 2, May 2021, pp. 298–319. <https://doi.org/10.1093/alh/ajab003>.
 
@@ -233,7 +233,7 @@ Hughes-Watkins, Lae’l. “Moving Toward a Reparative Archive: A Roadmap for a 
 
 Hunt, Keel. *The Family Business: How Ingram Transformed the World of Books*. Mint Editions, 2021.
 
-Hutner, Gordon. *What America Read: Taste, Class, and the Novel, 1920-1960*. University of North Carolina Press, 2009.
+Hutner, Gordon. *What America Read: Taste, Class, and the Novel, 1920–1960*. University of North Carolina Press, 2009.
 
 Johns, Adrian. *Piracy: The Intellectual Property Wars from Gutenberg to Gates*. University of Chicago Press, 2009.
 
@@ -269,13 +269,13 @@ McMenamin, Lex. “‘This Is Injustice’: How Leftist Zines Were Used to Sente
 
 Michelson, Mark. “Bertelsmann Closes Offset Paperback Manufacturers,” *Printing Impressions*, 16 May 2024, <https://www.piworld.com/article/bertelsmann-closes-offset-paperback-manufacturers-book-printing-plant/>.
 
-Miller, Laura J. and David Paul Nord, “Reading the Data on Books, Newspapers, and Magazines: A Statistical Appendix” *A History of the Book in America: Volume 5: The Enduring Book: Print Culture in Postwar America* edited by Michael Shudson et al., University of North Carolina Press, 2009, pp. 503-518.
+Miller, Laura J. and David Paul Nord, “Reading the Data on Books, Newspapers, and Magazines: A Statistical Appendix” *A History of the Book in America: Volume 5: The Enduring Book: Print Culture in Postwar America* edited by Michael Shudson et al., University of North Carolina Press, 2009, pp. 503–518.
 
 Milliot, Jim. “Lightning Source Turns 20,” *Publishers Weekly*, 16 Nov. 2018, <https://www.publishersweekly.com/pw/by-topic/industry-news/manufacturing/article/78626-lightning-source-turns-20.html>
 
 *MLA Handbook*. 9th ed., The Modern Language Association of America, 2021.
 
-Morgan, Bill. *The Works of Allen Ginsberg 1941-94: A Descriptive Bibliography*. Greenwood Press, 1995.
+Morgan, Bill. *The Works of Allen Ginsberg 1941–94: A Descriptive Bibliography*. Greenwood Press, 1995.
 
 Myles, Eileen. “Mimeo Opus.” *The Poetry Project Newsletter*, no. 89, 1982.
 
@@ -317,7 +317,7 @@ Sinykin, Dan. *Big Fiction*. Columbia University Press, 2023.
 
 Smith, Barbara Herrnstein. *Contingencies of Value: Alternative Perspectives for Critical Theory*. Harvard University Press, 1991.
 
-Solomon, Samuel. “Offsetting Queer Literary Labor,” *GLQ: A Journal of Lesbian and Gay Studies* vol. 24, no. 2–3, June 1, 2018), pp. 239-66, <https://doi.org/10.1215/10642684-4324801>
+Solomon, Samuel. “Offsetting Queer Literary Labor,” *GLQ: A Journal of Lesbian and Gay Studies* vol. 24, no. 2–3, June 1, 2018), pp. 239–66, <https://doi.org/10.1215/10642684-4324801>
 
 Stein, Jesse Adams. *Hot Metal: Material Culture and Tangible Labour*. Manchester University Press, 2016.
 
@@ -325,7 +325,7 @@ Tebbel, John William. *A History of Book Publishing in the United States*. Clock
 
 *The Chicago Manual of Style*. 18th ed., The University of Chicago Press, 2024.
 
-Uchmanowicz, Pauline. “A Brief History of CCLM/CLMP,” *The Massachusetts Review* vol. 44, no. 1/2, 2003, pp. 70-87
+Uchmanowicz, Pauline. “A Brief History of CCLM/CLMP,” *The Massachusetts Review* vol. 44, no. 1/2, 2003, pp. 70–87
 
 Underwood, Ted. “The Life Cycles of Genres.” *Journal of Cultural Analytics*, vol. 2, no. 2, May 2016. culturalanalytics.org, <https://doi.org/10.22148/16.005>.
 
@@ -354,7 +354,7 @@ Zinn, Howard. “Secrecy, Archives, and the Public Interest.” *The Midwestern 
 
 [^9]: Messarra’s book project addresses this subject in full.
 
-[^10]: International Typographical Union conflicts with NYC publishers in 1948 and 1962-3 likely prompted publishers to invest in and adopt phototypesetting and thereby offset printing. See Hattery and Bush; Kelber and Schlesinger.
+[^10]: International Typographical Union conflicts with NYC publishers in 1948 and 1962–3 likely prompted publishers to invest in and adopt phototypesetting and thereby offset printing. See Hattery and Bush; Kelber and Schlesinger.
 
 [^11]: As a New York union periodical boasted in 1963, “the fact is that New York City has a greater quantity of diversified printing equipment than any city on earth.…The fact is that New York City has a larger number of highly skilled craftsmen than any city on earth” (qtd. in Kelber and Schlesinger 203).
 
@@ -368,13 +368,13 @@ Zinn, Howard. “Secrecy, Archives, and the Public Interest.” *The Midwestern 
 
 [^16]: A trip to your local small press fair will make clear that many publishers still do not bother with ISBNs. As Argentine publisher Eric Schierloh puts it, “if our publications are not international, nor standard, nor exclusively books, then why and what is the ISBN for?” (Schierloh 8).
 
-[^17]: See also Alexander Manshel’s recent contribution to the Post45 Data Collective, “The National Endowment for the Arts Creative Writing Fellowships (1965-2024),” which provides a “comprehensive list of the writers sponsored by National Endowment for the Arts fellowships from the organization’s founding in 1965 to 2024, including information about those writers’ demographics, education, and geography.” NYC writers as a single geographical space received the most amount of awards (at least 347 writers listed their hometown as New York), but that is peanuts compared to the 3700+ awards given by the NEA over the period of study.
+[^17]: See also Alexander Manshel’s recent contribution to the Post45 Data Collective, “The National Endowment for the Arts Creative Writing Fellowships (1965–2024),” which provides a “comprehensive list of the writers sponsored by National Endowment for the Arts fellowships from the organization’s founding in 1965 to 2024, including information about those writers’ demographics, education, and geography.” NYC writers as a single geographical space received the most amount of awards (at least 347 writers listed their hometown as New York), but that is peanuts compared to the 3700+ awards given by the NEA over the period of study.
 
 [^18]: Amy Paeth refers to the connection between state and private interests as “state verse culture” in *The American Poet Laureate: A History of U.S. Poetry and the State*. R.M. Haines frequently critiques “literary exceptionalism” as “the belief that literature is a calling, a practice that is essential both to humanity and democracy, and that it is immune from economic critique,” situating that exceptionalism as an essential element for American imperialism. See various writings on R.M. Haines’ Substack “Out of Its Wooden Brain.”
 
 [^19]: See Romano 2019 for the history of these individual technologies. See also Kirschenbaum for a focus on word processors.
 
-[^20]: Readers interested in a sample of BBS fiction might browse Jason Scott’s archive at <http://www.textfiles.com/directory.html>, where goodies can be found such as the Rhode Island based “E-Mag” *Astral Avenue* (1986-7), whose first issue lampoons Stephen King’s writing as akin to “pigeontracks in cement.”
+[^20]: Readers interested in a sample of BBS fiction might browse Jason Scott’s archive at <http://www.textfiles.com/directory.html>, where goodies can be found such as the Rhode Island based “E-Mag” *Astral Avenue* (1986–7), whose first issue lampoons Stephen King’s writing as akin to “pigeontracks in cement.”
 
 [^21]: Democratized access to publishing does not necessarily translate to a diverse literary field. See Grossman, Spahr, and Young 2021.
 

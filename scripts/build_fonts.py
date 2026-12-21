@@ -77,13 +77,56 @@ TEXT_RANGES = [
 #     alone, on every page, and the site sets nothing in small caps (the
 #     stylesheet has no `.smallcaps` rule, so pandoc's `[text]{.smallcaps}`
 #     renders as plain text).
-#   * `lnum`/`tnum`/`onum`. Upstream's default figures are already lining,
-#     which is what the tables and dates want, so no figure feature is needed.
-LAYOUT_FEATURES = ["kern", "liga", "clig", "calt", "ccmp", "locl", "mark", "mkmk"]
+#   * `lnum`/`tnum`. Upstream's default figures are already lining and
+#     tabular, so the stylesheet gets those with `font-variant-numeric: normal`.
+# `onum` and `pnum` are kept: prose sets old-style proportional figures, whose
+# heights vary like lowercase letters, so years and percentages don't stand up
+# out of the line like capitals. (See `body` in css/style.css.)
+LAYOUT_FEATURES = ["kern", "liga", "clig", "calt", "ccmp", "locl", "mark", "mkmk",
+                   "onum", "pnum"]
 
 
 def expand(ranges):
     return [cp for lo, hi in ranges for cp in range(lo, hi + 1)]
+
+
+# EB Garamond's default old-style 1 is the historical form, a small-cap I: "2011"
+# reads as "20II" and a DOI's digits as Roman numerals. The font also contains
+# a modern old-style 1, but upstream wires it to no feature, so CSS cannot ask
+# for it. (tabular, proportional) x (upstream default, modern form).
+ONES = {"one.tosf": "one.tosf01", "one.osf": "one.01"}
+
+
+def use_modern_one(font):
+    """Point the figure features at the modern old-style 1 instead of the I form.
+
+    Runs before subsetting, so the closure keeps the new glyphs and drops the
+    old. The OFL permits the change, and the family reserves no font name.
+    """
+    missing = [g for g in ONES.values() if g not in font.getGlyphOrder()]
+    if missing:
+        raise SystemExit(f"EB Garamond no longer has {missing}; revisit ONES.")
+
+    swapped = 0
+    for lookup in font["GSUB"].table.LookupList.Lookup:
+        for st in lookup.SubTable:
+            st = getattr(st, "ExtSubTable", st)
+            if st.LookupType != 1:  # single substitution: onum, pnum, tnum, ...
+                continue
+            swapped += sum(v in ONES for v in st.mapping.values())
+            st.mapping = {ONES.get(k, k): ONES.get(v, v) for k, v in st.mapping.items()}
+    if not swapped:
+        raise SystemExit("No figure feature produces an old-style 1; revisit ONES.")
+
+    # Same class, so it is kerned after other glyphs exactly as the I form was.
+    for lookup in font["GPOS"].table.LookupList.Lookup:
+        for st in lookup.SubTable:
+            st = getattr(st, "ExtSubTable", st)
+            for name in ("ClassDef1", "ClassDef2"):
+                classes = getattr(getattr(st, name, None), "classDefs", {})
+                for old, new in ONES.items():
+                    if old in classes:
+                        classes[new] = classes[old]
 
 
 def subset_face(src, dest, unicodes):
@@ -105,6 +148,7 @@ def subset_face(src, dest, unicodes):
     # fonts and the weight axis has to survive.
 
     font = subset.load_font(str(src), options)
+    use_modern_one(font)
     subsetter = subset.Subsetter(options=options)
     subsetter.populate(unicodes=unicodes)
     subsetter.subset(font)

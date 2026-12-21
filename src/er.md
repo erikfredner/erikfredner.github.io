@@ -82,7 +82,7 @@ But I think that this process suggests—like the decline of the exegetical trad
 
 [^1]: Simon Parkin, “Bloodborne Creator Hidetaka Miyazaki: ‘I Didn’t Have a Dream. I Wasn’t Ambitious’,” _The Guardian_, March 31, 2015, sec. Games, <https://www.theguardian.com/technology/2015/mar/31/bloodborne-dark-souls-creator-hidetaka-miyazaki-interview>; Gene Park, “Confused by ‘Elden Ring’s’ Story? Let Us Explain.,” _Washington Post_, March 14, 2022, <https://www.washingtonpost.com/video-games/2022/03/14/elden-ring-story/>.
 
-[^2]: This helps us recognize the extent to which this phenomenon is and is not dependent on the internet as its medium. As the _Twin Peaks_ critical community began prior to the wide use of the world wide web (the show aired 1990-1992), and interpretation circulated in magazines (e.g., _Wrapped in Plastic_ and in books including the tie-ins).
+[^2]: This helps us recognize the extent to which this phenomenon is and is not dependent on the internet as its medium. As the _Twin Peaks_ critical community began prior to the wide use of the world wide web (the show aired 1990–1992), and interpretation circulated in magazines (e.g., _Wrapped in Plastic_ and in books including the tie-ins).
 
 [^3]: Stanley Eugene Fish, _Is There a Text in This Class? The Authority of Interpretive Communities_ (Cambridge, Mass: Harvard University Press, 1980).
 

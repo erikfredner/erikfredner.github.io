@@ -207,7 +207,7 @@ original argument.
 
 **Honor Code**
 
-The Honor Code is the university\'s statement on academic integrity,
+The Honor Code is the university's statement on academic integrity,
 written by students in 1921. It articulates university expectations of
 students and faculty in establishing and maintaining the highest
 standards in academic work. The Honor Code is an undertaking of the

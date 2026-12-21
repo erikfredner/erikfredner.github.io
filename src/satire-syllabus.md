@@ -167,7 +167,7 @@ The EE is required for all contracts. Failure to complete the EE
 automatically reduces your final grade in the course by one letter
 (e.g., from an A to a B). There are three components:
 
-1) Attend the Fall \'23 Majors' Fair as your Engagement Experience
+1) Attend the Fall ’23 Majors’ Fair as your Engagement Experience
     (more below)
 
 2) Complete an Academic Advising Activity
@@ -178,7 +178,7 @@ automatically reduces your final grade in the course by one letter
 
 [**Majors Fair**](https://virginia.presence.io/event/majors-fair-2)
 
-**Tuesday, October 10th, 1-4 pm @ Newcomb Ballroom**
+**Tuesday, October 10th, 1–4 pm @ Newcomb Ballroom**
 
 Stop by Newcomb Hall Ballroom to connect with more than 50 majors and
 academic programs! Get your questions answered, and have a walk around
@@ -385,10 +385,10 @@ accommodations FAQ](https://eocr.virginia.edu/student-religious-accommodations).
 
 [^2]: George S. Schuyler, *Black No More: Being an Account of the
     Strange and Wonderful Workings of Science in the Land of the Free,
-    A.D. 1933-1940* (College Park, Md: McGrath Pub. Co, 1969).
+    A.D. 1933–1940* (College Park, Md: McGrath Pub. Co, 1969).
 
 [^3]: Kurt Vonnegut, "Harrison Bergeron," in *Novels & Stories
-    1950-1962*, ed. Sidney Offit, The Library of America 226 (New York:
+    1950–1962*, ed. Sidney Offit, The Library of America 226 (New York:
     Library of America : Distributed to the trade in the United States
     by Penguin Group (USA) Inc, 2012), 763--70.
 
@@ -405,7 +405,7 @@ accommodations FAQ](https://eocr.virginia.edu/student-religious-accommodations).
 [^7]: Anita Loos, *Gentlemen Prefer Blondes: The Illuminating Diary of a
     Professional Lady* (London: Brentano's, Ltd, 1926), 1--60.
 
-[^8]: Edith Wharton, *Collected Stories, 1911-1937*, Library of America
+[^8]: Edith Wharton, *Collected Stories, 1911–1937*, Library of America
     122 (New York: Library of America, 2001), 1--25.
 
 [^9]: Dorothy Parker, *Complete Poems*, Penguin Twentieth-Century

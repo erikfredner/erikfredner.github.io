@@ -151,7 +151,7 @@ Students can earn up to 1000 points in this course.
 | Perusall Annotations | 100 | Four collaborative annotations of selected texts. |
 | Character Project | 100 | Examine a character of your choice in a creative project and analysis. Creative project could be a text chain, playlist, painting, or something else. |
 | Anthology Project | 200 | In small groups, design a unit of an anthology and make an argument for which stories you will include. Present your ideas in a slide deck and recorded presentation. Includes preparation steps to choose a theme and outline your work. |
-| Analysis Essay | 200 | Write a 3-4 page essay analyzing character and theme in literature by comparing and contrasting those elements in two texts: *Slaughterhouse-Five* and a short story of your choice. Includes a topic proposal, rough draft and peer review, final draft, and a reflection. |
+| Analysis Essay | 200 | Write a 3–4 page essay analyzing character and theme in literature by comparing and contrasting those elements in two texts: *Slaughterhouse-Five* and a short story of your choice. Includes a topic proposal, rough draft and peer review, final draft, and a reflection. |
 
 Table: Assignments and point values
 
@@ -411,7 +411,7 @@ During Fall, Winter, and Spring term the online Student Learning Experience surv
 ### Week 8: Narrative Structure; Return to Metafiction
 
 - Required Reading
-  - Vonnegut, *Slaughterhouse-Five:* Ch. 1-4
+  - Vonnegut, *Slaughterhouse-Five:* Ch. 1–4
 - Wednesday Assignments
   - Vonnegut DB
   - Presentation Showcase (peer comments)
@@ -423,7 +423,7 @@ During Fall, Winter, and Spring term the online Student Learning Experience surv
 ### Week 9: Postmodern Literature
 
 - Required Reading
-  - Vonnegut, *Slaughterhouse-Five:* Ch. 5-8
+  - Vonnegut, *Slaughterhouse-Five:* Ch. 5–8
 - Wednesday Assignments
   - Vonnegut DB
   - Essay Topic Selection
@@ -435,7 +435,7 @@ During Fall, Winter, and Spring term the online Student Learning Experience surv
 ### Week 10: Writing About Literature
 
 - Required Reading
-  - Vonnegut, *Slaughterhouse-Five:* Ch. 9-10
+  - Vonnegut, *Slaughterhouse-Five:* Ch. 9–10
 - Wednesday Assignments
   - Essay (Rough Draft)
 - Sunday Assignments
