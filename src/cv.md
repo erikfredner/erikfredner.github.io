@@ -21,7 +21,7 @@ hanging-lists: true
 ## Publications {.pdf-urls pdf-short="Selected Publications"}
 
 - []{.short} Fredner, Erik. ["Reading with Language Models."](reading-lms.html) In "Cultural AI," special issue, *MFS Modern Fiction Studies* 73, no. 1 (forthcoming).
-- []{.short} Fredner, Erik. ["The Ends of Reading."](the-ends-of-reading.html) *American Literature* 99, no. 4 (forthcoming).
+- []{.short} Fredner, Erik. ["The Ends of Reading."](the-ends-of-reading.html) *American Literature* 98, no. 4 (2026): 535--62.
 - []{.short} Fredner, Erik, and Luca Messarra. ["Leaving New York: The Dispersion of Twentieth-Century US Literary Publishing."](leaving-nyc.html) *American Literary History* 38, no. 4 (2026): 386--413.
 - []{.short} Fredner, Erik. ["Moving the Capital of US Literature from Boston to New York: Evidence from 11 Million Library of Congress Catalog Records."](https://c19datacollective.com/data/capital-us-literature/) In *The Nineteenth-Century Data Collective*, edited by Meredith Martin and Megan Ward. Princeton University Libraries, 2025.
 - []{.short} Fredner, Erik, and J. D. Porter. ["Counting on *The Norton Anthology of American Literature*."](https://doi.org/10.1632/S0030812923001189) *PMLA* 139, no. 1 (2024): 50--65.

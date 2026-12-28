@@ -17,7 +17,7 @@ article:
   status: published
   doi: 10.1215/00029831-12720407
   data: https://doi.org/10.5281/zenodo.18434695
-  notice: "The accepted article manuscript below will appear with invited responses. Copyright Duke University Press. All rights reserved. By permission of the publisher."
+  notice: "Copyright Duke University Press. All rights reserved. By permission of the publisher."
 ---
 
 ## Introduction
