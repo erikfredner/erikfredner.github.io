@@ -20,9 +20,8 @@
 --     set with no space between items; a list with any entry ending in a
 --     period, question mark, or exclamation point is a prose list and gets the
 --     template's default 2pt.
---   - Under a heading with the `.pdf-urls` class (Publications), each entry's
---     first link is also printed as a URL at the end of the entry, since a
---     printed CV cannot follow the hyperlinked title.
+--   - Links are the web's: the title is the hyperlink, and no URL or DOI is
+--     printed.
 --   - Relative links resolve against `site-url`; inline code becomes plain
 --     text (the template loads no monospace face).
 --
@@ -83,16 +82,6 @@ local function ends_in_punctuation(inlines)
   return text:match("[%.%?!]$") ~= nil
 end
 
-local function first_link(inlines)
-  local found
-  pandoc.Inlines(inlines):walk({
-    Link = function(l)
-      found = found or l.target
-    end,
-  })
-  return found
-end
-
 local function heading_title(h)
   if variant == "short" and h.attributes["pdf-short"] then
     return pandoc.Inlines({ pandoc.Str(h.attributes["pdf-short"]) })
@@ -130,7 +119,7 @@ local function sections_of(blocks)
   return sections
 end
 
-local function render_list(items, pdf_urls)
+local function render_list(items)
   local prose = false
   for _, it in ipairs(items) do
     if ends_in_punctuation(it.inlines) then prose = true end
@@ -139,18 +128,8 @@ local function render_list(items, pdf_urls)
     pandoc.RawBlock("latex", prose and "\\begin{entries}" or "\\begin{entries}[0pt]"),
   })
   for _, it in ipairs(items) do
-    local inlines = it.inlines
-    if pdf_urls then
-      local url = first_link(inlines)
-      -- Links into this site are left as hyperlinked titles only: the URL of
-      -- a page about the work is no help on paper, and printing them pushes
-      -- the short CV onto a third page.
-      if url and url:sub(1, #site_url) ~= site_url then
-        inlines:extend({ pandoc.Space(), pandoc.Link({ pandoc.Str(url) }, url), pandoc.Str(".") })
-      end
-    end
     local plain = pandoc.Inlines({ pandoc.RawInline("latex", "\\item ") })
-    plain:extend(inlines)
+    plain:extend(it.inlines)
     out:insert(pandoc.Plain(plain))
   end
   out:insert(pandoc.RawBlock("latex", "\\end{entries}"))
@@ -180,11 +159,10 @@ local function render(sections)
       end
     end
     if #parts > 0 then
-      local pdf_urls = s.header.classes:includes("pdf-urls")
       out:insert(pandoc.RawBlock("latex", "\\section{" .. latex(heading_title(s.header)) .. "}"))
       for _, p in ipairs(parts) do
         if p.kind == "list" then
-          out:extend(render_list(p.items, pdf_urls))
+          out:extend(render_list(p.items))
         elseif p.kind == "sub" then
           out:insert(pandoc.RawBlock("latex", "\\subsection{" .. latex(p.header.content) .. "}"))
         else

@@ -4,7 +4,7 @@
 --
 --   - []{.short} Entry text    an empty span marking an entry for the short
 --                              PDF. Removed here, with the space after it.
---   ## Heading {.pdf-urls pdf-short="Selected X"}
+--   ## Heading {pdf-short="Selected X"}
 --                              classes and attributes beginning with `pdf-`
 --                              on a heading. Removed here, so neither reaches
 --                              the <section> that --section-divs builds.
