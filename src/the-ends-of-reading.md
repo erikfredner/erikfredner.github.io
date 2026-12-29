@@ -18,6 +18,9 @@ article:
   doi: 10.1215/00029831-12720407
   data: https://doi.org/10.5281/zenodo.18434695
   notice: "Copyright Duke University Press. All rights reserved. By permission of the publisher."
+hero: images/halved_shares.mp4
+hero-poster: images/halved_shares-poster.png
+hero-alt: "Animated chart, “Three US federal surveys show declines in voluntary reading.” For adults and 13-year-olds, the odds of voluntary reading have fallen by about half. Adults who read a novel, short story, poem, or play in the past year: 57% in 1982, 40% in 2022. People 15 and older who read for personal interest on an average day: 26% in 2003, 16% in 2025. 13-year-olds who read for fun at least weekly: 51% in 2008, 35% in 2025. 9-year-olds: 71% in 2008, 61% in 2025."
 ---
 
 ## Introduction
