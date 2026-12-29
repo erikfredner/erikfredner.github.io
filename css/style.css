@@ -459,6 +459,13 @@ header > nav a[aria-current="page"] {
   color: var(--text);
 }
 
+/* Email and Signal open something other than a page of this site; the arrow
+   itself is drawn with the link chips' below. */
+header > nav a.nav-out::after {
+  display: inline-block;
+  margin-inline-start: 0.15em;
+}
+
 /* 2.75rem (44px) square: the glyph alone was a ~26px target, too small to
    hit reliably with a thumb. The negative block margin keeps the larger box
    from making the nav bar taller than the wordmark beside it. */
@@ -514,6 +521,12 @@ header > nav a[aria-current="page"] {
   header > nav.js-nav .nav-links a {
     display: block;
     padding-block: 0.3rem;
+  }
+
+  /* Cancel the arrow's own width (0.7em + 0.15em) so the stacked labels stay
+     centered on one axis with Blog and CV. */
+  header > nav.js-nav .nav-links a.nav-out::after {
+    margin-inline-end: -0.85em;
   }
 }
 
@@ -827,7 +840,9 @@ p.subtitle:has(a.chip) {
   margin-top: 0.75rem;
 }
 
-a.chip::after {
+/* The same arrow marks the nav items that leave the site (Email, Signal). */
+a.chip::after,
+header > nav a.nav-out::after {
   content: "";
   flex: none;
   width: 0.7em;

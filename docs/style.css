@@ -278,6 +278,10 @@ header > nav a:visited {
 header > nav a[aria-current="page"] {
   color: var(--text);
 }
+header > nav a.nav-out::after {
+  display: inline-block;
+  margin-inline-start: 0.15em;
+}
 .nav-toggle {
   font-family: inherit;
   display: none;
@@ -315,6 +319,9 @@ header > nav a[aria-current="page"] {
   header > nav.js-nav .nav-links a {
     display: block;
     padding-block: 0.3rem;
+  }
+  header > nav.js-nav .nav-links a.nav-out::after {
+    margin-inline-end: -0.85em;
   }
 }
 .back-to-top {
@@ -528,7 +535,8 @@ p.subtitle:has(a.chip) {
   text-wrap: wrap;
   margin-top: 0.75rem;
 }
-a.chip::after {
+a.chip::after,
+header > nav a.nav-out::after {
   content: "";
   flex: none;
   width: 0.7em;
